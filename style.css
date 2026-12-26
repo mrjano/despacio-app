@@ -1,0 +1,21 @@
+:root { --bg: #fff7eb; --ink: #2a1610; --soft: #6e5247; --accent: #ba3112; --card: #fff; --line: #f0dcc6; }
+@media (prefers-color-scheme: dark) { :root { --bg: #1b100c; --ink: #fff1e2; --soft: #cbb0a1; --accent: #ff9a4d; --card: #281813; --line: #42291f; } }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 ui-rounded, system-ui, -apple-system, "Segoe UI", sans-serif; }
+header { background: linear-gradient(160deg, #f9862f, #ba3112); color: #fff7eb; }
+header > div { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 0; }
+header img { width: 72px; height: 72px; border-radius: 16px; box-shadow: 0 0 0 2px #fff7eb55; }
+header h1 { margin: .75rem 0 .25rem; font-size: 2.4rem; line-height: 1.1; }
+header p { margin: 0; font-size: 1.15rem; }
+/* The waveform: a loop marked in the middle of a song. */
+.wave { display: block; width: 100%; height: 88px; margin-top: 1.5rem; }
+nav { max-width: 44rem; margin: 0 auto; padding: 1rem 1.25rem 0; display: flex; gap: 1.25rem; flex-wrap: wrap; }
+main { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem 4rem; }
+section + section { border-top: 1px solid var(--line); margin-top: 3rem; }
+h2 { font-size: 1.6rem; margin: 2rem 0 .5rem; }
+h3 { font-size: 1.05rem; margin: 1.5rem 0 .15rem; }
+p, ul { margin: .25rem 0 .75rem; }
+a { color: var(--accent); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: .75rem 1.1rem; margin: 1rem 0; }
+.soft { color: var(--soft); }
